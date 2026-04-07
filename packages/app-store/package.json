@@ -15,7 +15,7 @@
     "@calcom/zoomvideo": "*",
     "@calcom/dailyvideo": "*",
     "@calcom/office365video": "*",
-    "lodash": "^4.17.21"
+    "lodash": "^4.18.1"
   },
   "devDependencies": {
     "@calcom/types": "*"
